@@ -279,6 +279,8 @@ targets:
     platform: macOS
     sources:
       - path: ZigzagTests
+        # UpgradeFixtureTests reads these from the repository; as resources, their files of the same name collide.
+        excludes: ["Fixtures/zigzag-*"]
     dependencies:
       - target: Zigzag
     settings:
