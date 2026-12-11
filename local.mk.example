@@ -1,0 +1,9 @@
+# Copy to local.mk (git-ignored) and fill in. Nothing in that file is committed.
+
+# Your development team ID (Xcode > Settings > Accounts). Required to build.
+TEAM = XXXXXXXXXX
+# A bundle identifier of your own; the Debug app adds .dev. It cannot be upstream's (wang.zigao.zigzag), which only
+# upstream's team can sign. macOS keeps settings, website data, and permissions by it, so don't change it later.
+BUNDLE_ID = com.example.zigzag
+# Optional: where `make install` puts Zigzag.app.
+# INSTALL_PATH = /Applications

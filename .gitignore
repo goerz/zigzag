@@ -66,3 +66,6 @@ CLAUDE.local.md
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Personal build settings of this fork (local.mk.example)
+/local.mk

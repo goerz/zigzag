@@ -1,0 +1,25 @@
+// The fork's identity and signing. The Makefile hands this file to every xcodebuild call in XCODE_XCCONFIG_FILE,
+// which wins over the settings in project.yml, so upstream's project.yml stays as it is and merges cleanly.
+
+// Personal values (team, bundle identifier), written by `make` from the git-ignored local.mk.
+ZZ_BUNDLE_ID = com.example.zigzag
+#include? "Local.xcconfig"
+
+// These settings reach every target, the Swift packages' too: each has a value per target name, and a target
+// without one keeps its own.
+PRODUCT_BUNDLE_IDENTIFIER = $(ZZ_ID_$(TARGET_NAME):default=$(inherited))
+CODE_SIGN_ENTITLEMENTS = $(ZZ_ENTITLEMENTS_$(TARGET_NAME):default=$(inherited))
+
+// The suffix has to be .dev: the app keeps its data in "Zigzag Dev" instead of "Zigzag" by it (Support/Paths.swift).
+// The helpers keep upstream's identifiers, which the code connects to by name (PictureService, PDFService).
+ZZ_SUFFIX_Debug = .dev
+ZZ_SUFFIX_Release =
+ZZ_ID_Zigzag = $(ZZ_BUNDLE_ID)$(ZZ_SUFFIX_$(CONFIGURATION))
+ZZ_ENTITLEMENTS_Zigzag = Config/Fork.entitlements
+
+// No update feed key: Sparkle stays off, or the installed fork would replace itself with upstream's next release.
+SPARKLE_PUBLIC_KEY =
+
+// Only for this Mac: its own architecture, and no timestamp server.
+ONLY_ACTIVE_ARCH = YES
+OTHER_CODE_SIGN_FLAGS =
