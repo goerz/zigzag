@@ -220,6 +220,7 @@
 		49A39AA8B1E755A43261D931 /* SiteUserAgentsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C77DDF028C3FEB9C6AB4D5 /* SiteUserAgentsTests.swift */; };
 		49B5705AF506D79FED4C0E4B /* QuickLookPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B49D60C16026AE0BFEC1B6B6 /* QuickLookPage.swift */; };
 		4A1BC30C9B5ABF6AAA3B3D90 /* SaveFailureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F71A00B5EA5EDD64C993B3 /* SaveFailureTests.swift */; };
+		4A53FD81C1616C2955182376 /* ForkAboutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 785955889ACA5FFF6D8E66F8 /* ForkAboutTests.swift */; };
 		4A65CC145A4105C2BA63B742 /* SettingsPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB5152360ED2798576497043 /* SettingsPageTests.swift */; };
 		4ACC19B6A01DF157CE2C9A94 /* orion-history.sql in Resources */ = {isa = PBXBuildFile; fileRef = 5CBAF8A95BA2B524BCF4458E /* orion-history.sql */; };
 		4AD56EAFBF0AFF722B1CBEC0 /* PasswordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8DEA66B0550FB3754D7255 /* PasswordStore.swift */; };
@@ -680,6 +681,7 @@
 		E12D59946BA4DF7046EFE6F7 /* ImportCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58DD59DED7B66593D3CED57A /* ImportCoordinator.swift */; };
 		E137A0DE21BBDB974852712E /* EmojiSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F945D7E0BF21B2E2FD7A4C7 /* EmojiSearchTests.swift */; };
 		E1A05EC81079773031DC8766 /* MCPTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = D60AE774C9F1A97F60F3E627 /* MCPTools.swift */; };
+		E1FCAD35CFB8A4FC7092AE2F /* ForkInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C615BF7715F7691F015C271 /* ForkInfo.swift */; };
 		E24D17E5C482FF96E668D635 /* HistorySearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20799B218264BF5DCEEB6EB /* HistorySearch.swift */; };
 		E275C0ADE03D64F26A61DDA4 /* BookmarksShots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9204D814D41249AA359D45EE /* BookmarksShots.swift */; };
 		E31FC3B636082D37DDFB6A0D /* HistoryClusters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05040A784BBF98D3612C0A6A /* HistoryClusters.swift */; };
@@ -923,6 +925,7 @@
 		1B82054C6133E2CC5F2D859E /* PageFullScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageFullScreen.swift; sourceTree = "<group>"; };
 		1C0C3E71F0B6355A7C896DD7 /* SavePlaceSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavePlaceSheet.swift; sourceTree = "<group>"; };
 		1C39431B8AEC6A4334D9A32E /* WebKitSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebKitSetup.swift; sourceTree = "<group>"; };
+		1C615BF7715F7691F015C271 /* ForkInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForkInfo.swift; sourceTree = "<group>"; };
 		1CCAE80221973B45EBEABBA0 /* ObjCExceptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ObjCExceptions.h; sourceTree = "<group>"; };
 		1CFB1714D5AF6FF84CA7E719 /* ObjCExceptions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ObjCExceptions.m; sourceTree = "<group>"; };
 		1D97BA411C7C7F4944594B04 /* SavePath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavePath.swift; sourceTree = "<group>"; };
@@ -1170,6 +1173,7 @@
 		77ECA64FC76B1FB111087527 /* CookieBanners.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookieBanners.swift; sourceTree = "<group>"; };
 		780A3B4AB10685E805090D32 /* ExtensionKindTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionKindTests.swift; sourceTree = "<group>"; };
 		783CBD963E8B7B87EBB42489 /* BookmarksAPITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarksAPITests.swift; sourceTree = "<group>"; };
+		785955889ACA5FFF6D8E66F8 /* ForkAboutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForkAboutTests.swift; sourceTree = "<group>"; };
 		7890881D589D032D70E5DC20 /* SecurityFixesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityFixesTests.swift; sourceTree = "<group>"; };
 		795D70D21D90CC7FB8A2295D /* UpdateRelaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateRelaunch.swift; sourceTree = "<group>"; };
 		79CD40A1F162A94D5678E5FE /* DownloadHandoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadHandoff.swift; sourceTree = "<group>"; };
@@ -2203,6 +2207,7 @@
 				88F9F8B1C1119171EFC0072B /* DebugBridge.swift */,
 				27F3073C0E2D268EC8C3B767 /* DockProgress.swift */,
 				A61765B735BE30C84A0D55AA /* Feedback.swift */,
+				1C615BF7715F7691F015C271 /* ForkInfo.swift */,
 				B44EB9BF6FC867FFC2338545 /* HistoryMenu.swift */,
 				77478845778FB285ADD29C14 /* Library.swift */,
 				4363A8C97194CFB82618511C /* main.swift */,
@@ -2394,6 +2399,7 @@
 				CAD6EBE4FDC5D3D364E3807D /* FirstHourShots.swift */,
 				99EA89672F8CEED98F456851 /* FolderPeekTests.swift */,
 				CFFAB9323B9B8363B22FEE73 /* FolderTests.swift */,
+				785955889ACA5FFF6D8E66F8 /* ForkAboutTests.swift */,
 				C928420068829E660FA04DC9 /* FormSheetTests.swift */,
 				40E836EEF4732510A380805C /* FramePacingTests.swift */,
 				3C753D7948805748B235F981 /* FreezeReportTests.swift */,
@@ -3118,6 +3124,7 @@
 				28798EB4412E3A594A7C7C3C /* FirefoxManifest.swift in Sources */,
 				22CB86367DB1599FC15C556C /* FolderPage.swift in Sources */,
 				6CBDE471A75CE7FE6C91DC03 /* FolderPeek.swift in Sources */,
+				E1FCAD35CFB8A4FC7092AE2F /* ForkInfo.swift in Sources */,
 				AC1B158FB5D979FA4552705A /* FormSheet.swift in Sources */,
 				FCC4DBFC35BA2BDFD2797D17 /* FramePacing.swift in Sources */,
 				CFBDBBEF4E9DEF7AA83654FF /* Freezes.swift in Sources */,
@@ -3490,6 +3497,7 @@
 				8E9C87751F729D0FB864516A /* FirstHourShots.swift in Sources */,
 				47BFC2C8E886ECF5348C9FF2 /* FolderPeekTests.swift in Sources */,
 				08FACDB4874ECAC187142B05 /* FolderTests.swift in Sources */,
+				4A53FD81C1616C2955182376 /* ForkAboutTests.swift in Sources */,
 				9EBDB7B646861E6CE816243B /* FormSheetTests.swift in Sources */,
 				D4A9C4AC96EEB0FE442C5306 /* FramePacingTests.swift in Sources */,
 				0C5C2F5738FFF3C9FE3D145D /* FreezeReportTests.swift in Sources */,

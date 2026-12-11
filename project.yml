@@ -118,6 +118,9 @@ targets:
         SUPublicEDKey: $(SPARKLE_PUBLIC_KEY)
         # The passwords' Keychain group, with the signing team's prefix, so a build signed by anyone finds it.
         ZigzagKeychainGroup: $(AppIdentifierPrefix)app.zigzag.passwords
+        # The fork's repository and commit, for the Fork row in About: written by its Makefile, empty otherwise.
+        ZigzagForkRepository: $(ZZ_FORK_REPO)
+        ZigzagForkCommit: $(ZZ_FORK_COMMIT)
         SUEnableAutomaticChecks: true
         SUAutomaticallyUpdate: true
         # Every four hours while Zigzag runs (Updater adds a look on waking from sleep).

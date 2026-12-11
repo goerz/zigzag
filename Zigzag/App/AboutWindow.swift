@@ -158,6 +158,7 @@ private final class AboutView: NSView {
         AboutRow(String(localized: "Website", comment: "Row in the About window."), detail: "zigzagbrowser.com", open: URL(string: "https://zigzagbrowser.com")!),
         AboutRow(String(localized: "Source Code", comment: "Row in the About window; Star on GitHub is beside it."), detail: AboutWindowController.starOnGitHub,
                  open: Feedback.repoURL),
+    ] + (ForkInfo.current.map { [AboutRow(ForkInfo.title, detail: $0.detail, open: $0.url)] } ?? []) + [
         AboutRow(String(localized: "Developer", comment: "Row in the About window: the developer's website."), detail: "zigao.wang",
                  open: URL(string: "https://www.zigao.wang")!),
     ]
@@ -165,7 +166,7 @@ private final class AboutView: NSView {
     var debugRows: [(String, String)] { rows.map { ($0.title.stringValue, $0.detail.stringValue) } }
     #endif
     /// Hairlines between the rows, inset from the card's edges as a grouped list has them.
-    private let lines: [ColorView] = (0..<4).map { _ in ColorView(color: Tokens.Color.separator) }
+    private let lines: [ColorView] = (0..<(ForkInfo.current == nil ? 4 : 5)).map { _ in ColorView(color: Tokens.Color.separator) }
     /// The rows on one soft card, as a group of settings sits, so they read as one list.
     private let card = ColorView(color: Tokens.Color.surfaceGroup)
     /// The copyright, and the license as a link to its text.

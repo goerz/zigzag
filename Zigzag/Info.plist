@@ -272,6 +272,10 @@
 			</dict>
 		</dict>
 	</array>
+	<key>ZigzagForkCommit</key>
+	<string>$(ZZ_FORK_COMMIT)</string>
+	<key>ZigzagForkRepository</key>
+	<string>$(ZZ_FORK_REPO)</string>
 	<key>ZigzagKeychainGroup</key>
 	<string>$(AppIdentifierPrefix)app.zigzag.passwords</string>
 </dict>
