@@ -2348,6 +2348,7 @@ final class SettingsView: NSView, NSTextFieldDelegate {
                                    control: bookmarksBarToggle)
         bookmarksRow.keywords = String(localized: "bookmarks bar toolbar favorites row saved", comment: "Words that find the Bookmarks bar setting with Find a setting in Settings. Not shown.") + " 书签栏"
         appearanceGroup.add(bookmarksRow)
+        appearanceGroup.add(ForkBarColorSettings.row { [weak self] in self?.laidOutWidth = -1; self?.needsLayout = true })
         largeNamesToggle.onChange = { on in SpaceHeaderView.isLarge = on }
         sidebarLookGroup.add(FormRow(title: String(localized: "Large space names", comment: "A setting in Settings › Appearance."),
                                     detail: String(localized: "Shows the space’s name large and light above its tabs. When off, it’s a plain heading.", comment: "Explanation under “Large space names” in Settings › Appearance."),

@@ -2487,7 +2487,7 @@ final class BrowserRootView: SpaceFrameView {
     var barLightsFramed: Bool { topBarInset > 0 && !isInFullScreen }
 
     /// Framed, the bar is the top of the page's card; borderless or edge to edge, it starts at the window's top.
-    private var topBarInset: CGFloat { isEdgeToEdge || Self.isBorderless ? 0 : Tokens.Metric.cardInset }
+    private var topBarInset: CGFloat { isEdgeToEdge || Self.isBorderless || forkBarsOnFrame ? 0 : Tokens.Metric.cardInset }
 
     var cardFrame: NSRect {
         let whole = pageAreaFrame
@@ -2667,7 +2667,7 @@ final class BrowserRootView: SpaceFrameView {
     /// A page's clear color is no color here: a band drawn in it would show the page through the bar's own controls.
     private var barColor: NSColor? { barColor(over: pageColor) }
     private func barColor(over pageColor: NSColor?) -> NSColor? {
-        if let pageColor, pageColor.alphaComponent > 0.01 { return pageColor }
+        if let pageColor, pageColor.alphaComponent > 0.01, !forkBarsOnFrame { return pageColor }
         return topBarInset > 0 ? Tokens.Color.cardBackground : nil
     }
 
@@ -2675,7 +2675,7 @@ final class BrowserRootView: SpaceFrameView {
     /// the page's own color where it has a solid one, as Zigzag Mini's bar (`PageBar`), else the card's.
     private func refreshBarPaint() {
         if isImmersive {
-            let ground = pageColor.flatMap { $0.alphaComponent > 0.99 ? $0 : nil } ?? Tokens.Color.cardBackground
+            let ground = pageColor.flatMap { $0.alphaComponent > 0.99 && !forkBarsOnFrame ? $0 : nil } ?? Tokens.Color.cardBackground
             topBar.pageColor = ground
             topBar.ground = ground
         } else {
