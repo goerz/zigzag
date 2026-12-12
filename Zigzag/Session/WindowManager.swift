@@ -492,6 +492,9 @@ final class WindowManager {
     }
 
     private func open(_ url: URL, fromAnotherApp: Bool, allowsMini: Bool = true) {
+        // Fork: a page already open in a tab comes forward there instead (specs/fork-links-from-other-apps.md).
+        if fromAnotherApp, switchToOpenTab(for: url) { return }
+        defer { if fromAnotherApp { noteArrival(url) } }
         // Settings › Zigzag Mini can send links to a Zigzag Mini of their own instead; files and links before onboarding
         // still open here. Zigzag Mini is never saved, so nothing about the session changes.
         if fromAnotherApp, allowsMini, opensInMini(url) {
