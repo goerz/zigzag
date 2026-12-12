@@ -4264,6 +4264,7 @@ final class SettingsView: NSView, NSTextFieldDelegate {
                 }
             })
         }
+        shortcutsGroup.add(ShortcutOverridesSettings.row(changed: changed))
         reloadExtensionShortcuts(changed: changed)
     }
 

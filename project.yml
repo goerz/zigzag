@@ -13,6 +13,10 @@ packages:
   swift-markdown:
     url: https://github.com/swiftlang/swift-markdown
     exactVersion: 0.9.0
+  # Reads the fork's shortcut overrides file (ShortcutOverrideRules.swift).
+  TOMLDecoder:
+    url: https://github.com/dduan/TOMLDecoder
+    exactVersion: 0.4.5
 settings:
   base:
     SWIFT_VERSION: "6.0"
@@ -86,6 +90,7 @@ targets:
       - package: Sparkle
       - package: swift-markdown
         product: Markdown
+      - package: TOMLDecoder
       # Reads the pictures websites send (site icons and the like) in a sandbox of its own: Contents/XPCServices.
       - target: ZigzagImageDecoder
         embed: true

@@ -142,6 +142,7 @@ enum WebKitSetup {
             // script, so an extension's sign-in window and its pop-ups on a site have it too. It asks PageFrames' frames.
             if Passkeys.available { Passkeys.attachRequests(to: configuration.userContentController) }
             FramePacing.attach(to: configuration.userContentController)
+            ShortcutOverrides.attach(to: configuration.userContentController)
             configuration.userContentController.addUserScript(PageVideos.script)
             configuration.userContentController.add(PageVideos.shared, contentWorld: .defaultClient, name: PageVideos.messageName)
             MediaSessionActions.attach(to: configuration.userContentController)

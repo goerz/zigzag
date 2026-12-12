@@ -89,7 +89,7 @@
   Test: DeveloperToolTests.shippedKeysYouGaveAwayStayYours
 - Press a ⌘ key a page also uses (⌘S, ⌘[) → the page gets it first, and the menu only if the page doesn't take it.
   Test: PageShortcutsTests.everythingElseIsThePagesFirst
-- Press a tab, window or address key on a page (⌘T, ⌘W, ⇧⌘T) → it always goes to the browser.
+- Press a tab, window or address key on a page (⌘T, ⌘W, ⇧⌘T) → it always goes to the browser, unless a rule in Settings › Shortcuts › Shortcut Overrides gives it to the page (`fork-shortcut-overrides.md`).
   Test: PageShortcutsTests.theBrowsersOwnKeysStayItsOwn
 - Press ⌥⌘← or ⌥⌘→ on a page that uses those keys → the space still switches.
   Test: PageShortcutsTests.theSpaceKeysStayTheBrowsers
